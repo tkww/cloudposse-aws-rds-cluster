@@ -1,0 +1,11 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: cloudposse-aws-rds-cluster
+  annotations:
+    github.com/project-slug: tkww/cloudposse-aws-rds-cluster
+    contact/zone: platform
+spec:
+  type: other
+  lifecycle: production
+  owner: platform
